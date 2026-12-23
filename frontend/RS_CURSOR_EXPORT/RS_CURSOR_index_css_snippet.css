@@ -1,0 +1,17 @@
+/**
+ * RS_CURSOR — Merge into src/index.css
+ *
+ * 1) Replace your first @import line with this combined fonts import (or add DM Sans + Syne to your existing Google Fonts URL):
+ */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap');
+
+/**
+ * 2) Paste this block after @tailwind utilities; (or near the top of the file after tailwind directives):
+ */
+/* AI Grade Predictor dashboard (matches reference HTML typography) */
+.ai-grade-dashboard {
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+.ai-grade-dashboard .font-syne {
+  font-family: 'Syne', system-ui, sans-serif;
+}
